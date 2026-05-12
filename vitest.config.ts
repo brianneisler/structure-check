@@ -6,7 +6,7 @@ export default defineConfig({
     environment: 'node',
     testTimeout: 10000,
     include: ['__tests__/**/*.test.ts'],
-    exclude: ['node_modules', 'dist'],
+    exclude: ['node_modules', 'dist', '__tests__/fixtures/**'],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'lcov', 'html', 'json'],
@@ -23,6 +23,12 @@ export default defineConfig({
         'src/index.ts',
         'src/types/**',
       ],
+      thresholds: {
+        lines: 85,
+        functions: 85,
+        statements: 85,
+        branches: 75,
+      },
     },
   },
 });

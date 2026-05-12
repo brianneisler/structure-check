@@ -1,0 +1,30 @@
+{
+  "checkers": {
+    "test-alignment": {
+      "enabled": true,
+      "exemptDirectories": ["__tests__"],
+      "exemptPatterns": ["**/index.ts"]
+    },
+    "build-artifacts": {
+      "enabled": true,
+      "exemptPatterns": []
+    },
+    "folder-structure": {
+      "enabled": true,
+      "rules": [
+        {
+          "match": "packages/*/src",
+          "recursive": true,
+          "children": {
+            "directories": ["{kebab-case}", "__tests__", "__mocks__"],
+            "files": ["*"]
+          }
+        }
+      ]
+    },
+    "node-version": {
+      "enabled": true
+    }
+  },
+  "workspaces": {}
+}

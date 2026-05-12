@@ -1,0 +1,21 @@
+{
+  "checkers": {
+    "test-alignment": {
+      "enabled": true,
+      "exemptDirectories": ["__tests__"],
+      "exemptPatterns": ["**/index.ts"]
+    },
+    "build-artifacts": {
+      "enabled": true,
+      "exemptPatterns": []
+    },
+    "folder-structure": {
+      "enabled": true,
+      "rules": []
+    },
+    "node-version": {
+      "enabled": true
+    }
+  },
+  "workspaces": {}
+}

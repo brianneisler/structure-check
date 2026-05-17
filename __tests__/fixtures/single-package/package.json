@@ -1,0 +1,8 @@
+{
+  "name": "single-package-fixture",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
